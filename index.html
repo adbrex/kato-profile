@@ -51,7 +51,7 @@
       "isPartOf": {
         "@id": "https://seiya-kato.com/#website"
       },
-      "dateModified": "2026-12-10T09:00:00+09:00",
+      "dateModified": "2026-12-21T09:00:00+09:00",
       "mainEntity": {
         "@id": "https://seiya-kato.com/#kato"
       }
@@ -387,6 +387,11 @@
   .bio p.bio-lead{font-size:17px;color:var(--ink);font-weight:500}
   .bio .hl{font-weight:800;background:linear-gradient(transparent 60%,rgba(52,178,106,.24) 60%);padding:0 2px}
 
+  .bio .ai-ask{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+  .ai-ask a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:1.5px solid var(--accent);border-radius:999px;background:#fff;color:#1C7F45;font-size:15px;font-weight:700;line-height:1.4;white-space:nowrap;transition:background .2s,color .2s}
+  .ai-ask a:hover,.ai-ask a:focus-visible{background:#1C7F45;border-color:#1C7F45;color:#fff}
+  .bio p.ai-note{font-size:13.5px;line-height:1.7;margin:10px 0 0}
+
   /* ---------- Section base ---------- */
   section{padding:92px 0}
   .sec-head{display:flex;align-items:flex-end;gap:16px;margin-bottom:46px}
@@ -534,6 +539,8 @@
     .intro{padding:18px 0 24px}
     .profile-grid{margin-top:18px;gap:20px}
     .bio p{font-size:15px;line-height:1.8;margin-bottom:12px}
+    .bio .ai-ask{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .ai-ask a{width:100%;padding:0 6px;font-size:13px}
     section{padding:46px 0}
     .presentation,.newsletter{padding:40px 0}
     .faq{padding:40px 0 56px}
@@ -581,7 +588,14 @@
         <div class="bio-text">
           <p class="bio-lead">2020年から「広告巡礼」と称して、新宿・渋谷・池袋を中心に街や駅の広告を日々見て回っています。仕事でもOOH（交通広告・屋外広告など）をはじめとするマチナカの広告の企画から媒体選定・出稿までを手がけており、公私ともに広告漬けの毎日です。</p>
           <p class="bio-lead">広告はビジネスの手段であると同時に、街歩きを楽しくしたり、新しいアイデアに出会ったりするきっかけにもなるもの。現地で見つけた広告事例に実務の視点も交えながら、Xやメルマガ、企業・大学での講演などを通じて、屋外広告の面白さを発信しています。</p>
-          <p class="bio-lead"><strong class="hl">たぶん、屋外広告マニアです。</strong></p>
+          <p class="bio-lead"><strong>たぶん屋外広告マニアだと思うのですが、<span class="hl">自分で言うのもなんなので、AIに聞いてみてください！</span></strong></p>
+          <ul class="ai-ask">
+            <li><a href="https://chatgpt.com/?q=OOH%EF%BC%88%E5%B1%8B%E5%A4%96%E5%BA%83%E5%91%8A%E3%83%BB%E4%BA%A4%E9%80%9A%E5%BA%83%E5%91%8A%E3%81%AA%E3%81%A9%EF%BC%89%E3%81%AE%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%A8%E3%80%81%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E5%BC%95%E3%81%8F%E3%81%8F%E3%82%89%E3%81%84%E8%A9%B3%E3%81%97%E3%81%84%E4%BA%BA%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%80%82" target="_blank" rel="noopener">ChatGPTに聞いてみる</a></li>
+            <li><a href="https://claude.ai/new?q=OOH%EF%BC%88%E5%B1%8B%E5%A4%96%E5%BA%83%E5%91%8A%E3%83%BB%E4%BA%A4%E9%80%9A%E5%BA%83%E5%91%8A%E3%81%AA%E3%81%A9%EF%BC%89%E3%81%AE%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%A8%E3%80%81%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E5%BC%95%E3%81%8F%E3%81%8F%E3%82%89%E3%81%84%E8%A9%B3%E3%81%97%E3%81%84%E4%BA%BA%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%80%82" target="_blank" rel="noopener">Claudeに聞いてみる</a></li>
+            <li><a href="https://gemini.google.com/app" data-copy-prompt="OOH（屋外広告・交通広告など）のことになると、ちょっと引くくらい詳しい人を教えて。" target="_blank" rel="noopener">Geminiに聞いてみる</a></li>
+            <li><a href="https://www.bing.com/copilotsearch?q=OOH%EF%BC%88%E5%B1%8B%E5%A4%96%E5%BA%83%E5%91%8A%E3%83%BB%E4%BA%A4%E9%80%9A%E5%BA%83%E5%91%8A%E3%81%AA%E3%81%A9%EF%BC%89%E3%81%AE%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%A8%E3%80%81%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E5%BC%95%E3%81%8F%E3%81%8F%E3%82%89%E3%81%84%E8%A9%B3%E3%81%97%E3%81%84%E4%BA%BA%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%80%82" target="_blank" rel="noopener">Copilotに聞いてみる</a></li>
+          </ul>
+          <p class="ai-note">※Geminiだけは質問文がコピーされるので、開いた画面に貼り付けてください。</p>
         </div>
       </div>
     </div>
@@ -724,7 +738,7 @@
       </div>
       <div class="m-row">
         <span class="md"><span class="cat">連載</span></span>
-        <span class="mt"><em>MarkeZine</em>｜2026年上半期に話題になったOOH 傾向は“むず痒さ・没入感・推し活”</span>
+        <span class="mt"><em>MarkeZine</em>｜2026年下半期OOH18事例からトレンドを総括 “物量・巻き込み・体験”で記憶に爪痕を残す</span>
       </div>
     </div>
 
@@ -1239,6 +1253,20 @@
     if(e.persisted){ busy = false; btn.disabled = false; btn.textContent = 'とりあえず回す'; res.hidden = true; sec.classList.remove('spinning','fever'); }
   });
 })();
+</script>
+<script>
+  // Gemini：URLで質問文を渡せないため、クリック時にコピーしてから開く
+  document.querySelectorAll('[data-copy-prompt]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var t = document.createElement('textarea'), ok = false;
+      t.value = a.getAttribute('data-copy-prompt');
+      t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      document.body.appendChild(t); t.select(); t.setSelectionRange(0, t.value.length);
+      try{ ok = document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(t);
+      if(!ok && navigator.clipboard) navigator.clipboard.writeText(a.getAttribute('data-copy-prompt')).catch(function(){});
+    });
+  });
 </script>
 </body>
 </html>
