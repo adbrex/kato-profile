@@ -51,7 +51,7 @@
       "isPartOf": {
         "@id": "https://seiya-kato.com/#website"
       },
-      "dateModified": "2026-12-21T09:00:00+09:00",
+      "dateModified": "2026-12-22T09:00:00+09:00",
       "mainEntity": {
         "@id": "https://seiya-kato.com/#kato"
       }
@@ -402,7 +402,7 @@
   .media-note{font-size:16.5px;color:var(--ink-soft);margin:-30px 0 32px;max-width:44em}
   .media-note a{color:var(--accent);text-decoration:underline;font-weight:700;text-underline-offset:3px}
 
-  /* ---------- Connect (newsletter / OOH友の会 / lunch) ---------- */
+  /* ---------- Connect (newsletter / lunch) ---------- */
   .newsletter{background:var(--bg-soft);border-top:1px solid var(--line);padding:64px 0}
   .way-h{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:40px 0 14px;font-size:20px;line-height:1.4;font-weight:900;color:var(--ink)}
   .way-h.first{margin-top:0}
@@ -427,6 +427,11 @@
   .ml-desc b{color:var(--ink);font-weight:800}
   .ml-act{flex:0 0 auto;display:flex;flex-direction:column;align-items:stretch;gap:10px}
   .ml-btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;background:#1C7F45;color:#fff;font-weight:700;font-size:15px;white-space:nowrap;transition:background .2s,transform .2s}
+  .ml-card.ml-feature{border:2px solid var(--accent);padding:30px 32px;box-shadow:0 22px 44px -30px rgba(52,178,106,.75)}
+  .ml-feature .ml-dish{width:200px;height:133px}
+  .ml-feature .ml-title{font-size:20px;margin-bottom:8px}
+  .ml-feature .ml-desc{font-size:16px;line-height:1.9}
+  .ml-photo{object-fit:cover;border-radius:14px}
   .ml-btn:hover{background:#14592F;transform:translateY(-2px)}
 
   /* ---------- Presentation (実績) ---------- */
@@ -551,6 +556,10 @@
     .ml-card{padding:22px 20px;gap:16px}
     .ml-logo,.ml-dish{width:120px}
     .ml-dish{height:80px}
+    .ml-card.ml-feature{padding:22px 20px 24px}
+    .ml-feature .ml-dish{width:150px;height:100px}
+    .ml-feature .ml-title{font-size:18px}
+    .ml-feature .ml-desc{font-size:15px;line-height:1.8}
     .nl-card{padding:22px 20px 24px}
     .way-h.main{font-size:21px}
     .roulette{padding:60px 0 76px}
@@ -586,8 +595,8 @@
     <div class="profile-grid">
       <div class="bio reveal">
         <div class="bio-text">
-          <p class="bio-lead">2020年から「広告巡礼」と称して、新宿・渋谷・池袋を中心に街や駅の広告を日々見て回っています。仕事でもOOH（交通広告・屋外広告など）をはじめとするマチナカの広告の企画から媒体選定・出稿までを手がけており、公私ともに広告漬けの毎日です。</p>
-          <p class="bio-lead">広告はビジネスの手段であると同時に、街歩きを楽しくしたり、新しいアイデアに出会ったりするきっかけにもなるもの。現地で見つけた広告事例に実務の視点も交えながら、Xやメルマガ、企業・大学での講演などを通じて、屋外広告の面白さを発信しています。</p>
+          <p class="bio-lead">2020年から「広告巡礼」と称して、新宿・渋谷・池袋を中心に街や駅の広告を日々見て回っています。仕事でもOOH（交通広告・屋外広告など）を中心としたマチナカ広告の企画から媒体選定・出稿までを手がけており、公私ともに広告漬けの毎日です。</p>
+          <p class="bio-lead">やっていることは超属人的ですが、だからこそ私にしかできない独自視点コンテンツをXやメルマガ、企業・大学での登壇・勉強会等を通じて発信しています。</p>
           <p class="bio-lead"><strong>たぶん屋外広告マニアだと思うのですが、<span class="hl">自分で言うのもなんなので、AIに聞いてみてください！</span></strong></p>
           <ul class="ai-ask">
             <li><a href="https://chatgpt.com/?q=OOH%EF%BC%88%E5%B1%8B%E5%A4%96%E5%BA%83%E5%91%8A%E3%83%BB%E4%BA%A4%E9%80%9A%E5%BA%83%E5%91%8A%E3%81%AA%E3%81%A9%EF%BC%89%E3%81%AE%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%A8%E3%80%81%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E5%BC%95%E3%81%8F%E3%81%8F%E3%82%89%E3%81%84%E8%A9%B3%E3%81%97%E3%81%84%E4%BA%BA%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%80%82" target="_blank" rel="noopener">ChatGPTに聞いてみる</a></li>
@@ -602,7 +611,7 @@
   </div>
 </section>
 
-<!-- ============ CONNECT (newsletter / OOH友の会 / lunch) ============ -->
+<!-- ============ CONNECT (newsletter / lunch) ============ -->
 <section class="newsletter" id="newsletter">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -616,32 +625,14 @@
         <div class="nl-form">
           <iframe src="https://adbrex.theletter.jp/embed" height="200" frameborder="0" scrolling="no" loading="lazy" title="ニュースレター登録フォーム"></iframe>
         </div>
-        <p class="nl-desc">実際に見た屋外広告の考察や、企画のヒントになりそうなニュースを<b>平日毎朝6時</b>にお届けする<b>無料メルマガ</b>。読者限定なので、Xではあまり書かないことも含め、割と自由に書いています。読者の約6割が毎日開封。<b>メルアドだけで登録できます。</b></p>
+        <p class="nl-desc">実際に見た屋外広告の考察や、企画のヒントになりそうなニュースを平日毎朝6時にお届けする<b>無料メルマガ</b>。読者限定なので、Xではあまり書かないことも含め、割と自由に書いています。読者の約6割が毎日開封。メルアドだけで登録できます。</p>
       </div>
     </div>
 
-    <h3 class="way-h reveal" id="tomonokai"><span class="way-bar" aria-hidden="true"></span>OOH友の会</h3>
-    <div class="ml-card reveal">
-      <img class="ml-logo" src="img/ooh-tomonokai-logo.svg" alt="OOH友の会" width="334" height="176" loading="lazy">
-      <div class="ml-text">
-        <p class="ml-title">ニッチなOOH情報を、こっそりシェア。</p>
-        <p class="ml-desc">屋外広告ネタや、ニッチな広告媒体の情報、日々のちょっとした発見などをメンバー限定でシェアしています。情報を発信するだけでなく、いろいろな意見を交わしたい！と思い、掲示板で気軽に話せる場を作りました。OOH好きの方はぜひ。</p>
-      </div>
-      <div class="ml-act">
-        <a class="ml-btn" href="https://note.com/adbrex_/membership/join" target="_blank" rel="noopener">友の会をのぞいてみる →</a>
-      </div>
-    </div>
-
-    <h3 class="way-h reveal" id="lunch"><span class="way-bar" aria-hidden="true"></span>ランチ</h3>
-    <div class="ml-card reveal">
-      <svg class="ml-dish" viewBox="0 0 150 100" role="img" aria-label="麻婆豆腐">
-        <rect x="0" y="0" width="150" height="100" rx="14" fill="#E8F6EE"/>
-        <g class="steam" fill="none" stroke="#B5C8BC" stroke-width="2.6" stroke-linecap="round">
-          <path d="M60 34c-4-4 4-7 0-12s3-8 0-11"/>
-          <path d="M75 31c-4-4 4-7 0-12s3-8 0-11"/>
-          <path d="M90 34c-4-4 4-7 0-12s3-8 0-11"/>
-        </g>
-        <g id="mapo-dish">
+    <h3 class="way-h main reveal" id="lunch"><span class="way-bar" aria-hidden="true"></span>ランチ</h3>
+    <div class="ml-card ml-feature reveal">
+      <img class="ml-dish ml-photo" src="img/lunch-mapo.jpg" alt="渋谷で食べた麻婆豆腐" width="600" height="400" loading="lazy">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="mapo-dish">
         <path d="M28 54c2 22 22 34 47 34s45-12 47-34z" fill="#FFFFFF"/>
         <path d="M34 70c9 10 23 15 41 15s32-5 41-15" fill="none" stroke="#34B26A" stroke-width="2.4" stroke-linecap="round"/>
         <rect x="61" y="86" width="28" height="5" rx="2.5" fill="#D8DACE"/>
@@ -660,11 +651,10 @@
           <circle cx="58" cy="45.5" r="1.6"/><circle cx="81" cy="45" r="1.6"/><circle cx="73" cy="57" r="1.5"/>
           <circle cx="98" cy="55" r="1.6"/><circle cx="48" cy="54" r="1.5"/><circle cx="89" cy="60" r="1.4"/>
         </g>
-        </g>
-      </svg>
+        </g></defs></svg>
       <div class="ml-text">
         <p class="ml-title">渋谷でランチ</p>
-        <p class="ml-desc">いろいろな方の仕事や考え方に触れるのが好きで、2020年からランチを続けています。気づけば、のべ300人以上の方とご一緒してきました。特にかしこまった話をするわけでも、営業するわけでもありません。とりあえず渋谷で麻婆豆腐食べましょう。</p>
+        <p class="ml-desc">いろいろな方の仕事や考え方に触れるのが好きで、2020年からランチを続けています。気づけば、のべ300人以上の方とご一緒してきました。特にかしこまった話をするわけでも、営業するわけでもありません。<b>とりあえず渋谷で麻婆豆腐食べましょう。</b></p>
       </div>
       <div class="ml-act">
         <a class="ml-btn" href="https://timerex.net/s/kato.seiya_a288/f6985603/" target="_blank" rel="noopener">ランチの日程を選ぶ →</a>
@@ -740,6 +730,10 @@
         <span class="md"><span class="cat">連載</span></span>
         <span class="mt"><em>MarkeZine</em>｜2026年下半期OOH18事例からトレンドを総括 “物量・巻き込み・体験”で記憶に爪痕を残す</span>
       </div>
+      <div class="m-row">
+        <span class="md"><span class="cat">雑誌掲載</span></span>
+        <span class="mt"><em>POPEYE（総合報道）2026年12月号</em>｜巻頭インタビュー「深窓智窓」に掲載</span>
+      </div>
     </div>
 
     <div class="media-more">
@@ -765,7 +759,7 @@
           <p class="faq-h">2. 「アドクロ」の企画・運営</p>
           <p>株式会社ビズパが運営する広告情報サイト「アドクロ」の企画・運営に携わっています。全国の広告媒体の情報や広告事例、広告・マーケティングの最新動向、調査データなどを発信しています。</p>
           <p class="faq-h">3. SNS・メルマガでの情報発信</p>
-          <p>2020年から「広告巡礼」と称して、新宿・渋谷・池袋を中心に街や駅の広告を日々見て回っています。現地で収集した広告事例や屋外広告の最新トレンド、広告クリエイティブや媒体の活用方法、実務経験を踏まえた独自の考察を、X（旧Twitter）やメールマガジン<a href="#newsletter">「屋外広告レター」</a>、<a href="#tomonokai">「OOH友の会」</a>などで発信しています。</p>
+          <p>2020年から「広告巡礼」と称して、新宿・渋谷・池袋を中心に街や駅の広告を日々見て回っています。現地で収集した広告事例や屋外広告の最新トレンド、広告クリエイティブや媒体の活用方法、実務経験を踏まえた独自の考察を、X（旧Twitter）やメールマガジン<a href="#newsletter">「屋外広告レター」</a>、<a href="https://note.com/adbrex_/membership/join" target="_blank" rel="noopener">「OOH友の会」</a>などで発信しています。</p>
           <p class="faq-h">4. イベント登壇・講演・講師・企業研修</p>
           <p>屋外広告・交通広告の最新事例やトレンド、広告の企画・媒体選定・活用方法などをテーマに、業界イベントや企業セミナー、大学の授業、自治体の勉強会などで登壇・講演・講師活動を行っています。また、法人向けの社内研修や新入社員研修にも対応しています。</p>
           <p><span class="ul">広告の面白さや可能性を伝える場を増やしていきたい</span>と考えていますので、少しでもご関心があれば、ぜひお声がけください。</p>
@@ -894,7 +888,7 @@
           </ul>
           <p>同じ場所に何度も足を運び、広告を継続的に見続けることで、単発の広告事例だけでは見えてこない<span class="ul">屋外広告・交通広告のトレンドや変化を捉える</span>ことができます。</p>
           <p>広告巡礼はすべて加藤自身が行っており、<b>黒子はいません</b>。同じ人間が同じ視点で、複数のエリアを長年にわたって見続けるからこそ、個々の広告を「点」として捉えるだけでなく、<span class="ul">エリアや媒体、時期を横断した屋外広告全体の動きを「面」として捉えられる</span>ことが特徴です。インターネット上の情報だけでは得られない、現地ならではの一次情報を蓄積し続けています。</p>
-          <p>広告巡礼で得た広告事例や知見は、加藤誠也のX、メルマガ<a href="#newsletter">「屋外広告レター」</a>、<a href="#tomonokai">「OOH友の会」</a>、広告情報サイト「アドクロ」などを通じて発信しています。また、広告の企画・媒体選定・出稿支援、大学での講義、企業向けの社内研修・新入社員研修、セミナーや講演活動にも活用しています。</p>
+          <p>広告巡礼で得た広告事例や知見は、加藤誠也のX、メルマガ<a href="#newsletter">「屋外広告レター」</a>、<a href="https://note.com/adbrex_/membership/join" target="_blank" rel="noopener">「OOH友の会」</a>、広告情報サイト「アドクロ」などを通じて発信しています。また、広告の企画・媒体選定・出稿支援、大学での講義、企業向けの社内研修・新入社員研修、セミナーや講演活動にも活用しています。</p>
           <p>広告巡礼を通じて蓄積してきた膨大な広告事例と、広告媒体の選定・買い付け・出稿に携わってきた実務経験。この両方を持ち合わせていることが、屋外広告ウォッチャーとしての加藤誠也の強みです。</p>
         </div>
       </details>
@@ -1030,7 +1024,7 @@
           <p>また、広告のセオリーから外れた展開にも興味があります。一般的には弱点とされるものを強みに変えたり、あえて広告のセオリーと逆のことをしたりする事例を見ると、なぜそれが成立しているのかを深掘りしたくなります。</p>
           <p>広告巡礼で気になった広告については、企業の公式情報やプレスリリース、市場調査データ、過去の広告事例なども調べながら考察しています。もちろん、広告主や制作者の意図をすべて把握できるわけではないので、<span class="ul">確認できた事実と、自分自身の考察は区別する</span>ようにしています。</p>
           <p>広告を見る生活者としての素直な感覚と、広告の企画・媒体選定・買い付け・出稿に携わる実務者としての視点。この両方を持ちながら、目の前の広告から次の広告企画に生かせるヒントを探しています。</p>
-          <p>こうした屋外広告の事例分析や考察は、加藤誠也のメルマガ<a href="#newsletter">「屋外広告レター」</a>や<a href="#tomonokai">「OOH友の会」</a>を中心に発信しています。</p>
+          <p>こうした屋外広告の事例分析や考察は、加藤誠也のメルマガ<a href="#newsletter">「屋外広告レター」</a>や<a href="https://note.com/adbrex_/membership/join" target="_blank" rel="noopener">「OOH友の会」</a>を中心に発信しています。</p>
           <p>また、広告の企画や媒体選定、クリエイティブなどについてご相談いただいた際にも、こうした視点を踏まえて一緒に考えています。検討中の広告企画に別の視点を取り入れたいときや、媒体・クリエイティブの選択に迷ったときなどにも、お役に立てることがあるかと思います。</p>
           <p class="faq-dm">ご相談は<a href="https://x.com/adbrex_" target="_blank" rel="noopener">XのDM</a>からどうぞ。</p>
         </div>
@@ -1118,12 +1112,11 @@
 (function(){
   // 当選確率（weight）は合計100。見た目のマスは均等。
   var ITEMS = [
-    { key:'newsletter', icon:'✉️', lines:['屋外広告レター','登録'], name:'屋外広告レター登録', weight:50, color:'#CFEBDB', url:'https://adbrex.theletter.jp/', dest:'屋外広告レターの登録ページ' },
-    { key:'lunch',      icon:'🌶️', iconSvg:'mapo-dish', lines:['ランチに','行く'], name:'ランチに行く', weight:22, color:'#ECE7BC', url:'https://timerex.net/s/kato.seiya_a288/f6985603/', dest:'ランチの日程調整ページ' },
-    { key:'tomonokai',  icon:'💬', lines:['OOH友の会','をのぞく'],  name:'OOH友の会をのぞく',  weight:17, color:'#A9D8BC', url:'https://note.com/adbrex_/membership/join', dest:'OOH友の会のページ' },
-    { key:'home',       icon:'🏠', lines:['直帰'],                 name:'直帰',               weight:11, color:'#E2E4DC', url:'https://www.yahoo.co.jp/', dest:'Yahoo! JAPANのトップページ' }
+    { key:'newsletter', icon:'✉️', lines:['屋外広告レター','登録'], name:'屋外広告レター登録', weight:40, color:'#CFEBDB', url:'https://adbrex.theletter.jp/', dest:'屋外広告レターの登録ページ' },
+    { key:'lunch',      icon:'🌶️', iconSvg:'mapo-dish', lines:['ランチに','行く'], name:'ランチに行く', weight:50, color:'#ECE7BC', url:'https://timerex.net/s/kato.seiya_a288/f6985603/', dest:'ランチの日程調整ページ' },
+    { key:'home',       icon:'🏠', lines:['直帰'],                 name:'直帰',               weight:10, color:'#E2E4DC', url:'https://www.yahoo.co.jp/', dest:'Yahoo! JAPANのトップページ' }
   ];
-  var SUPER_SPIN_RATE = 0.5;   // 2回目以降に確変（スーパースピン）が起きる確率。1回目は必ず確変
+  var SUPER_SPIN_RATE = 0.5;   // 確変（スーパースピン）が起きる確率。何回目でも同じ
   var WAIT_MS = 1500;          // 結果を見せてから移動するまで
 
   var R = 138, N = ITEMS.length, SEG = 360 / N, NS = 'http://www.w3.org/2000/svg';
@@ -1212,7 +1205,7 @@
     // 回した回数はタブを閉じるまで記憶（戻るボタンで戻ってきても2回目として数える）
     var count = 0;
     try { count = parseInt(sessionStorage.getItem('rl_spins') || '0', 10) || 0; sessionStorage.setItem('rl_spins', String(count + 1)); } catch(e){}
-    var superSpin = !reduce && (count === 0 || Math.random() < SUPER_SPIN_RATE);
+    var superSpin = !reduce && Math.random() < SUPER_SPIN_RATE;
     track('roulette_spin', { spin_number: count + 1, super_spin: superSpin ? 'yes' : 'no' });
     sec.classList.add('spinning');
 
