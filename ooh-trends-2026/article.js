@@ -24,7 +24,7 @@
     function zoom(pic){
       opener=pic;
       const enlarged = new Image();
-      enlarged.src=pic.currentSrc||pic.src;
+      enlarged.src=pic.src;
       enlarged.alt=pic.alt;
       pop.replaceChildren(enlarged);
       const cap=pic.closest('figure').querySelector('figcaption');
