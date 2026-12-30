@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://seiya-kato.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -35,5 +35,55 @@
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url><loc>https://seiya-kato.com/ooh-trends-2026/</loc><lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/OOH-2026-thumbnail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/higashimaru-shinjuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/higashimaru-cards.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/rakuen-ikebukuro.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/chargespot-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/bleach-wall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/bleach-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/dhw-harajuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/caloriemate-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/ariel-ikebukuro.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/darts-shinjuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/exit8-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/max-strap.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/air-nz-shinjuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/peoplex-busstop.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/donki-ikebukuro.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/kitkat-shinjuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/anta-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/enkin-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/enkin-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/bebichhichi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/kfc-board.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/kfc-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/conan-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/caa-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/audio-technica.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/uruorich-train.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/aobazaka-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/haiiro-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/alconix-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/toloveru-shinjuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/chiikawa-shinjuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/lux-kuromi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/ministop-face.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/ministop-soft.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/jikinin-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/m1-shinjuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/m1-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/jr-skiski.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/pairs-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/notion-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/smartnews-toranomon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/hunter-shibuya.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/hunter-wall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/mana-shinjuku.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/kuriyama-ikebukuro.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/ebidan-magnet.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seiya-kato.com/ooh-trends-2026/images/ebidan-shibuya.jpg</image:loc></image:image>
   </url>
 </urlset>
