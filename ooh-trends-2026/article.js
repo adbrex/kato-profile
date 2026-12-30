@@ -50,6 +50,11 @@
     });
     dialog.addEventListener('close',()=>{pop.replaceChildren();if(opener)opener.focus({preventScroll:true})})
   }
+  const letter=document.querySelectorAll('.actions a.primary');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:1});
+    letter.forEach(a=>io.observe(a));
+  }
   const faq = Array.from(document.querySelectorAll('.story details'));
   let prior=[];
   addEventListener('beforeprint',()=>{prior=faq.filter(f=>f.open);faq.forEach(f=>f.open=true)});

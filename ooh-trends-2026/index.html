@@ -15,6 +15,8 @@
     if(!a) return;
     var txt = (a.textContent || a.getAttribute('aria-label') || '').replace(/\s+/g,' ').trim().slice(0,80);
     gtag('event','link_click',{ link_text: txt, link_url: a.href, outbound: !!(a.host && a.host !== location.host) });
+    // メルマガのボタン（どの位置のボタンかも記録）
+    if(a.matches('.actions .primary') && a.host === 'adbrex.theletter.jp') gtag('event','newsletter_click',{ button_position: a.closest('.writer') ? '1_冒頭（登録）' : a.closest('.lcta-l') ? '2_事例の後（一覧）' : '3_関連記事の後（一覧）' });
   }, true);
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -36,7 +38,7 @@
 <meta property="og:image:height" content="840">
 <meta property="og:image:alt" content="2026年に話題になった屋外広告の現地写真18点。カロリーメイト ゼリー、ちいかわ、KFC、HUNTER×HUNTER、ヒガシマル醤油、M-1グランプリなど">
 <meta property="article:published_time" content="2026-12-30">
-<meta property="article:modified_time" content="2026-12-30">
+<meta property="article:modified_time" content="2026-12-31">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@adbrex_">
 <script type="application/ld+json">
@@ -76,7 +78,7 @@
    "description": "広告巡礼が日課の屋外広告ウォッチャー・加藤誠也が、街で実際に見て集めた情報をもとに、2026年の屋外広告（OOH）トレンドを整理。話題になった広告事例を、10の傾向に分けて紹介します。",
    "inLanguage": "ja",
    "datePublished": "2026-12-30",
-   "dateModified": "2026-12-30",
+   "dateModified": "2026-12-31",
    "author": {
     "@id": "https://seiya-kato.com/#kato"
    },
@@ -626,11 +628,12 @@
   <span class="deck">話題のOOH広告事例と10の傾向</span></h1>
   <div class="byline">
     <a href="#author" rel="author"><img src="images/kato.jpg" width="400" height="400" alt="" decoding="async"><span>加藤誠也</span></a>
-    <time datetime="2026-12-30">2026年12月30日更新</time>
+    <time datetime="2026-12-31">2026年12月31日更新</time>
   </div>
   
 <figure><img class="hero" src="images/OOH-2026-thumbnail.jpg" srcset="images/OOH-2026-thumbnail-800.webp 800w, images/OOH-2026-thumbnail-1200.webp 1200w" sizes="(max-width:780px) 94vw, 748px" width="1600" height="840" fetchpriority="high" decoding="async" alt="2026年に話題になった屋外広告の現地写真18点。カロリーメイト ゼリー、ちいかわ、KFC、HUNTER×HUNTER、ヒガシマル醤油、M-1グランプリなど"></figure>
   <p class="standfirst">2026年の屋外広告は、<strong>「じっくり見たくなる」「わざわざ見に行きたくなる」</strong>広告が目立ちました。243種類のレシピが並ぶ壁、撮ると絵が変わるポスター、街に隠れた115人のキャラクター。話題になった屋外広告・交通広告（OOH）の注目事例を、2020年から街の広告を見て歩いている屋外広告ウォッチャーの加藤誠也が、10の傾向に分けて整理しました。</p>
+  <p class="xtag"><b>反響の大きかった事例は、Xでも振り返っています。</b>リポストやいいねが多かった2026年の屋外広告・交通広告を、ハッシュタグ<a href="https://x.com/hashtag/OOH%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A2026">#OOH振り返り2026</a>からまとめて見られます。</p>
   <details class="mobile-nav"><summary>目次</summary>
     <nav aria-label="記事の目次"><a href="#overview">10の傾向と事例一覧</a>
 <a href="#flow">2026年の流れ</a>
@@ -646,14 +649,15 @@
 <a href="#fans"><span>10</span>推し活と広告の「聖地化」</a>
 <a href="#buzz">2026年にバズったOOH</a>
 <a href="#use">企画への生かし方</a>
-<a href="#read">関連記事20本</a>
+<a href="#read">関連記事17本</a>
+<a href="#themes">テーマ別OOH事例</a>
 <a href="#faq">費用や効果の疑問</a>
 <a href="#author">この記事を書いた人</a>
 </nav>
   </details>
 </header>
 
-<!-- ========== 書き手の紹介と屋外広告レターへの登録案内 ========== -->
+<!-- ========== 書き手の紹介 ========== -->
 <aside class="writer" aria-label="書き手の紹介とニュースレターのご案内">
 <p class="writer-h">この記事を書いた人</p>
 <div class="writer-photo"><img src="images/kato.jpg" width="400" height="400" alt="屋外広告ウォッチャーの加藤誠也" decoding="async"></div>
@@ -662,7 +666,7 @@
 <div class="writer-text"><p>2020年から、新宿・渋谷・池袋の街や駅を歩いて、気になった広告を写真に撮っています。ふだんの仕事も屋外広告で、企画や媒体選び、出稿のお手伝いが中心です。MarkeZineやBRUTUS.jpにも寄稿しています。</p>
 <p class="writer-links"><a href="https://x.com/adbrex_">X</a><a href="https://note.com/adbrex_">note</a><a href="#author">詳しいプロフィール</a></p></div>
 <div class="writer-news"><p><b>平日の朝6時、広告の話をメールで届けています。</b>この記事の事例も、多くはこのニュースレターで紹介したものです。</p>
-<div class="actions"><a class="primary" href="https://adbrex.theletter.jp/">無料で登録する</a></div></div>
+<div class="actions"><a class="primary" href="https://adbrex.theletter.jp/subscribe/r?login_redirect_newsletter=https%3A%2F%2Fadbrex.theletter.jp">無料でレターを受け取る</a><p class="news-note">メールアドレスだけで登録</p></div></div>
 </aside>
 
 <!-- ========== 一覧表 ========== -->
@@ -1027,16 +1031,18 @@
 <p class="return"><a href="#overview">↑ 事例一覧に戻る</a></p></section>
 
 
-<!-- ========== 屋外広告レターへの登録案内 ========== -->
+<!-- ========== 屋外広告レターの過去の号へのご案内 ========== -->
 <aside class="lcta lcta-l" aria-label="ニュースレターのご案内">
 <p class="lcta-label"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.8 7.2 12 13l8.2-5.8"/></svg><span>加藤誠也の屋外広告レター</span></p>
-<p class="lcta-title">次の注目事例は、朝6時のメールで。</p>
-<p class="lcta-body">気になる広告は見つかりましたか？ 私は今日も、街で広告を探しています。見つけた広告は「なぜ足が止まったのか」まで考えて、ニュースレターでお届けしています。</p>
+<p class="lcta-title">この記事に載せていない広告も、まだまだあります。</p>
+<p class="lcta-body">街で見つけた広告の「なぜ、この場所？」「なぜ、この言葉？」を、平日の毎朝、ニュースレターで考えています。過去の号は、一覧からまとめて見られます。</p>
+<p class="lcta-pick">よく読まれている号</p>
 <ul class="lcta-list">
-<li>現地で見つけた広告の写真と考察</li>
-<li>広告・マーケティングの最新ニュースを、要約とひとことコメントで</li></ul>
-<div class="actions"><a class="primary" href="https://adbrex.theletter.jp/">無料でレターを受け取る</a></div>
-<p class="lcta-note">平日朝6時配信・メールアドレスだけで登録</p>
+<li><a href="https://adbrex.theletter.jp/posts/828624cc-6be7-445d-a8e6-f3d96397622a">なぜ湖池屋はOOHを出し続ける？</a></li>
+<li><a href="https://adbrex.theletter.jp/posts/6a243023-30c7-45e8-a421-a438cc9c0050">転職サービスが「転職は慎重に。」と伝える広告</a></li>
+<li><a href="https://adbrex.theletter.jp/posts/42abe540-9151-45a6-97bf-c677896ce522">「食べるハンディファン」の狙い</a></li></ul>
+<div class="actions"><a class="primary" href="https://adbrex.theletter.jp/posts?sort=popular">人気のレター一覧を見る</a></div>
+<p class="lcta-note">読者限定の号も、無料登録で全文読めます</p>
 </aside>
 
 <!-- ========== バズったOOH ========== -->
@@ -1116,7 +1122,7 @@
 
 <!-- ========== 関連記事 ========== -->
 <section aria-labelledby="read">
-<h2 id="read">屋外広告トレンドをもっと知る <wbr>関連記事20本</h2>
+<h2 id="read">屋外広告トレンドをもっと知る <wbr>関連記事17本</h2>
 <p>ここからは、私の寄稿、ニュースレター、X、note、登壇の記録から、2026年の屋外広告が分かる記事を紹介します。時間がなければ、最初の2本だけでも流れをつかめます。</p>
 <div class="reading-group">
 <h3 id="read-year">2026年の広告トレンドを通して知る</h3>
@@ -1128,16 +1134,9 @@
 <h3 id="read-buzz">話題になったOOH、バズった屋外広告</h3>
 <div class="reading"><p class="pub"><time datetime="2026-12-29">2026年12月29日</time>　X・記事</p><h4><a href="https://x.com/adbrex_/status/2137839735284584920">2026年、いいね1,000超の屋外広告20事例</a></h4><p>私のXで、いいねが1,000を超えた広告を件数つきで紹介しています。上位にはアイドルやVTuberが並ぶなか、人物が出てこない8番出口とCHARGESPOTも入りました。</p></div>
 <div class="reading"><p class="pub"><time datetime="2026-12-28">2026年12月28日</time>　X・記事</p><h4><a href="https://x.com/adbrex_/status/2137365731616694763">2026年、たくさんブックマークされた屋外広告事例（200件超の10事例）</a></h4><p>「あとで見返したい」と保存された広告の10選です。企画の参考を探すなら、いいねよりこちらが役に立つはず。</p></div>
+<div class="reading"><p class="pub"><time datetime="2026-12-30">2026年12月30日</time>　X・記事</p><h4><a href="https://x.com/adbrex_/status/2138172301720047709">2026年、「その手があったか」と思った屋外広告10事例</a></h4><p>反響が多く、アイデアで目を引いた広告の10選です。電柱に隠れた場所を逆手に取ったペアーズ、閉店する店の看板を「THANKS」に変えたハンズ渋谷店。企画に使える3つの切り口も書きました。</p></div>
 <div class="reading"><p class="pub"><time datetime="2026-08-10">2026年8月10日</time>　屋外広告レター・号外｜登録なしで全文公開</p><h4><a href="https://adbrex.theletter.jp/posts/4f79517b-a16d-4df5-b3ca-cb6ee4102abc">EBiDANのジャックがすごい！</a></h4><p>渋谷から山手線の車内まで、私が実際に見つけた掲出場所を順に紹介しました。大規模なジャックの全体像をつかみたいときに。</p></div>
 <div class="reading"><p class="pub"><time datetime="2026-06-14">2026年6月14日</time>　屋外広告レター・号外｜登録なしで全文公開</p><h4><a href="https://adbrex.theletter.jp/posts/a1100a59-79e6-40d4-81c7-2976f10de978">街で見つけたW杯広告16連発</a></h4><p>ビール、テレビ、銀行、タイヤ。同じワールドカップを、業種の違う会社がどう料理したかを見比べられます。</p></div>
-</div>
-<div class="reading-group">
-<h3 id="read-theme">テーマ別に見る「屋外広告10事例」</h3>
-<div class="reading"><p class="pub"><time datetime="2026-12-30">2026年12月30日</time>　note</p><h4><a href="https://note.com/adbrex_/n/n6cccca6620cd">【屋外広告10事例】問いかけ・謎解き・参加型の広告</a></h4><p>三択クイズ、計算問題、フラッシュ撮影、街歩き。見る人の手や頭を動かす広告を集めました。「5!＋4!＋3!」で150周年を知らせた広告は、解けた瞬間に覚えてしまいます。</p></div>
-<div class="reading"><p class="pub"><time datetime="2026-12-30">2026年12月30日</time>　note</p><h4><a href="https://note.com/adbrex_/n/n13af0485e927">【屋外広告10事例】スポーツの広告</a></h4><p>世界陸上を「世界最大の運動会」と言い換えるなど、詳しくない人の興味も引く見せ方がそろいました。競技のどこを切り取るかで、広告はこんなに変わります。</p></div>
-<div class="reading"><p class="pub"><time datetime="2026-12-29">2026年12月29日</time>　note</p><h4><a href="https://note.com/adbrex_/n/ne1f7d9f99dbc">【屋外広告10事例】美容・スキンケアの広告</a></h4><p>柱をカービィのボトルに変え、モヤイ像の顔にパックをかぶせる。肌で試せない屋外で、使い心地をどう想像してもらうかの工夫が見えます。</p></div>
-<div class="reading"><p class="pub"><time datetime="2026-12-29">2026年12月29日</time>　note</p><h4><a href="https://note.com/adbrex_/n/nb616eee43360">【屋外広告10事例】年末年始と冬の広告</a></h4><p>クリスマス、忘年会、箱根駅伝。みんなが同じ場面を思い浮かべられる季節は、短い言葉でも伝わります。冬の出稿を考えている方に。</p></div>
-<div class="reading"><p class="pub"><time datetime="2026-12-29">2026年12月29日</time>　note</p><h4><a href="https://note.com/adbrex_/n/n628c3899c911">【屋外広告10事例】学校・語学・習い事の広告</a></h4><p>大学は「覚えてもらう」、英会話は「始める壁を下げる」、教習所は「通った後の暮らしを見せる」。業種ごとの悩みの違いが、最初の一言に表れています。</p></div>
 </div>
 <div class="reading-group">
 <h3 id="read-place">どこに出すか。場所と時期を考える</h3>
@@ -1148,6 +1147,7 @@
 </div>
 <div class="reading-group">
 <h3 id="read-plan">コピー、企画の通し方、効果の見方</h3>
+<div class="reading"><p class="pub"><time datetime="2026-12-30">2026年12月30日</time>　X・記事</p><h4><a href="https://x.com/adbrex_/status/2138213205679931518">2026年、数字の見せ方がうまかった屋外広告10事例</a></h4><p>63本のホームランを、63種類のボトルで見せた伊藤園。部屋の物が売れたらいくらかを大きく出したメルカリ。実績の数字を、見る人が気になる形に変えるヒントになります。</p></div>
 <div class="reading"><p class="pub"><time datetime="2026-12-10">2026年12月10日</time>　屋外広告レター｜全文は無料登録</p><h4><a href="https://adbrex.theletter.jp/posts/bba35625-3f2a-4537-9589-67ac97169e0b">ビジネス書になりきった加湿器広告</a></h4><p>電車のドア横に並ぶビジネス書の広告、と思ったら業務用加湿器「うるおリッチ」。「累計10万部」ではなく「10万台」と書いてあって、やっと気づきました。</p></div>
 <div class="reading"><p class="pub"><time datetime="2026-09-07">2026年9月7日</time>　屋外広告レター｜全文は無料登録</p><h4><a href="https://adbrex.theletter.jp/posts/96fa122f-8d0e-4a12-ad09-d837df54c7a3">情報を減らすほど、人は探す</a></h4><p>大森元貴さん「灰色」の広告は、一瞬「印刷ミス？」と思うほど大胆でした。書かれていないから、答えを探してしまう。物量とは反対側の目立ち方です。</p></div>
 <div class="reading"><p class="pub"><time datetime="2026-05-29">2026年5月29日</time>　静岡マーケティングサロン・登壇レポート</p><h4><a href="https://note.com/shizuoka_marke/n/n268370e769f5">広告の最前線から考える静岡の広告クリエイティブの未来</a></h4><p>思わず二度見する場所の選び方と、前例のない企画を社内でどう通すか。東京以外で広告を企画する方にも読んでほしい内容です。</p></div>
@@ -1156,14 +1156,38 @@
 
 </section>
 
-<!-- ========== 屋外広告レターへの登録案内 ========== -->
+<!-- ========== 屋外広告レターの過去の号へのご案内 ========== -->
 <aside class="lcta lcta-m" aria-label="ニュースレターのご案内">
 <p class="lcta-label"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.8 7.2 12 13l8.2-5.8"/></svg><span>加藤誠也の屋外広告レター</span></p>
-<p class="lcta-title">気になったレター、全文読めます。</p>
-<p class="lcta-body">上の一覧で「全文は無料登録」と書いた屋外広告レターは、登録すると最後まで読めます。次の号からは、メールでも届きます。</p>
-<div class="actions"><a class="primary" href="https://adbrex.theletter.jp/">無料登録して全文を読む</a></div>
-<p class="lcta-note">平日朝6時配信</p>
+<p class="lcta-title">ほかの号も、のぞいてみませんか。</p>
+<p class="lcta-body">ここで紹介したのは、過去のレターのほんの一部です。気になる見出しを見つけたら、その号だけ読むのも歓迎です。</p>
+<div class="actions"><a class="primary" href="https://adbrex.theletter.jp/posts">過去のレター一覧を見る</a></div>
+<p class="lcta-note">読者限定の号も、無料登録で全文読めます</p>
 </aside>
+
+<!-- ========== テーマ別OOH事例 ========== -->
+<section aria-labelledby="themes">
+<h2 id="themes">テーマ別OOH事例</h2>
+<p>ここからは2026年に限らず、これまでに見つけた広告をテーマごとに10事例ずつ選んだ、noteの特集です。企画の参考に、気になるテーマからどうぞ。</p>
+<h3 class="th">表現から探す</h3>
+<ul class="themes">
+<li><a href="https://note.com/adbrex_/n/n4f343dd82820">数字が気になる広告</a><p>空港まで最速36分、1,960分の1の確率、30秒のCMのための原画174枚。読んだあと、つい自分の身近な数字を探してしまいます。</p></li>
+<li><a href="https://note.com/adbrex_/n/na5f48b71c1a1">たとえ方が面白い広告</a><p>ガリガリ君は「食べるハンディファン」、レッドブルは狩りの道具。意外な置き換えなのに、見ると納得する広告を集めました。</p></li>
+<li><a href="https://note.com/adbrex_/n/n6cccca6620cd">問いかけ・謎解き・参加型の広告</a><p>三択クイズ、計算問題、フラッシュ撮影、街歩き。「5!＋4!＋3!」で150周年を知らせた広告は、解けた瞬間に覚えてしまいます。</p></li>
+</ul>
+<h3 class="th">季節から探す</h3>
+<ul class="themes">
+<li><a href="https://note.com/adbrex_/n/naed8c032bf6e">春と新生活の広告</a><p>1月の部屋探しから、4月の入社式や通勤まで。見つけた順に追うと、一人の新生活のようにつながりました。</p></li>
+<li><a href="https://note.com/adbrex_/n/nb616eee43360">年末年始と冬の広告</a><p>クリスマス、忘年会、箱根駅伝。みんなが同じ場面を思い浮かべられる季節は、短い言葉でも伝わります。</p></li>
+</ul>
+<h3 class="th">業種・ジャンルから探す</h3>
+<ul class="themes">
+<li><a href="https://note.com/adbrex_/n/n13af0485e927">スポーツの広告</a><p>世界陸上を「世界最大の運動会」と言い換えるなど、詳しくない人の興味も引く見せ方がそろいました。</p></li>
+<li><a href="https://note.com/adbrex_/n/ne1f7d9f99dbc">美容・スキンケアの広告</a><p>柱をカービィのボトルに変え、モヤイ像の顔にパックをかぶせる。肌で試せない屋外で、使い心地を伝える工夫が見えます。</p></li>
+<li><a href="https://note.com/adbrex_/n/n628c3899c911">学校・語学・習い事の広告</a><p>大学は「覚えてもらう」、英会話は「始める壁を下げる」。業種ごとの悩みの違いが、最初の一言に表れています。</p></li>
+</ul>
+<p class="th-more">広告ごとの写真と感想も、<a href="https://note.com/adbrex_">note</a>で紹介しています。</p>
+</section>
 
 <!-- ========== Q&A ========== -->
 <section aria-labelledby="faq">
@@ -1326,7 +1350,8 @@
 <a href="#fans"><span>10</span>推し活と広告の「聖地化」</a>
 <a href="#buzz">2026年にバズったOOH</a>
 <a href="#use">企画への生かし方</a>
-<a href="#read">関連記事20本</a>
+<a href="#read">関連記事17本</a>
+<a href="#themes">テーマ別OOH事例</a>
 <a href="#faq">費用や効果の疑問</a>
 <a href="#author">この記事を書いた人</a>
 </nav></aside></article></main>
